@@ -1,1 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1秒コーデ</title>
 
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- 上：画像 -->
+    <div class="top-area">
+        <div class="grid" id="grid">
+
+            <div class="card" onclick="goPage('casual')">
+                <img src="/static/img/tops.jpeg">
+                <div class="label">カジュアル</div>
+            </div>
+
+            <div class="card" onclick="goPage('mode')">
+                <img src="/static/img/tops.jpeg">
+                <div class="label">モード</div>
+            </div>
+
+            <div class="card" onclick="goPage('street')">
+                <img src="/static/img/tops.jpeg">
+                <div class="label">ストリート</div>
+            </div>
+
+            <div class="card" onclick="goPage('clean')">
+                <img src="/static/img/tops.jpeg">
+                <div class="label">きれいめ</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 下：色選択 -->
+    <div class="bottom-area">
+
+        <div class="select-bar">
+            カテゴリを選択してください
+        </div>
+
+        <div class="filter">
+            <p>色</p>
+
+            <div class="color" data-color="black" style="background:black;"></div>
+            <div class="color" data-color="beige" style="background:#e7bf6b;"></div>
+            <div class="color" data-color="white" style="background:#eee;"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
